@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>document.documentElement.classList.add('js')</script>
+<title>Sadlovsky flowers | Květinářství Praha 9, Černý Most (OD Hasso)</title>
+<meta name="description" content="Květinářství Sadlovsky flowers v OD Hasso na Černém Mostě. Čerstvé kytice, růže, květinová aranžmá, svatební floristika a adventní věnce. Po–Pá 9–19, So 9–13.">
+<meta name="theme-color" content="#F7F3EE">
+<!-- TODO: replace canonical/OG URLs once the domain points to Vercel -->
+<link rel="canonical" href="https://sflowers.biz/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="Sadlovsky flowers">
+<meta property="og:title" content="Sadlovsky flowers | Květinářství Černý Most">
+<meta property="og:description" content="Čerstvé kytice, svatební floristika a adventní věnce. OD Hasso, Breitcetlova 771/6, Praha 9.">
+<meta property="og:url" content="https://sflowers.biz/">
+<!-- REPLACE with client photo: og-image.jpg (1200x630) -->
+<meta property="og:image" content="https://images.unsplash.com/photo-1523693916903-027d144a2b7d?auto=format&fit=crop&w=1200&h=630&q=75">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Favicon: lotus mark -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23F7F3EE'/%3E%3Cg fill='none' stroke='%23B89A7A' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M32 12c6 7 6 21 0 31-6-10-6-24 0-31z'/%3E%3Cpath d='M32 43c-8-3-13-11-13-20 7 2 12 10 13 20zM32 43c8-3 13-11 13-20-7 2-12 10-13 20z'/%3E%3Cpath d='M32 43c-10 0-19-4-23-12 9-2 18 3 23 12zM32 43c10 0 19-4 23-12-9-2-18 3-23 12z'/%3E%3Cpath d='M16 49q16 4 32 0'/%3E%3C/g%3E%3C/svg%3E">
+
+<!-- Fonts: 2 families only -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+
+<!-- Preload hero (REPLACE with client photo: hero-bouquet.jpg) -->
+<link rel="preload" as="image" fetchpriority="high"
+  href="https://images.unsplash.com/photo-1523693916903-027d144a2b7d?auto=format&fit=crop&w=800&q=70"
+  imagesrcset="https://images.unsplash.com/photo-1523693916903-027d144a2b7d?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1523693916903-027d144a2b7d?auto=format&fit=crop&w=1080&q=70 1080w, https://images.unsplash.com/photo-1523693916903-027d144a2b7d?auto=format&fit=crop&w=1800&q=70 1800w, https://images.unsplash.com/photo-1523693916903-027d144a2b7d?auto=format&fit=crop&w=2600&q=70 2600w"
+  imagesizes="100vw">
+
+<!--
+  ======================================================================
+  IMAGE INDEX (all placeholders from Unsplash; swap for client Instagram photos)
+  Search this file for "REPLACE with client photo" to find each spot.
+  ----------------------------------------------------------------------
+  hero-bouquet.jpg ............ photo-1523693916903-027d144a2b7d (hero + OG)
+  xmas-wreath-dried-orange.jpg  photo-1765911738147-a8a3e9145aa1
+  xmas-wreath-pinecones.jpg ... photo-1766823343169-f3837a5ed114
+  xmas-advent-candles.jpg ..... photo-1577025728734-7ec67bdb97d0
+  cat-kytice.jpg .............. photo-1572454591674-2739f30d8c40
+  cat-ruze.jpg ................ photo-1594505270395-a47b48ffbc74
+  cat-aranzma.jpg ............. photo-1457089328109-e5d9bd499191
+  cat-svatby.jpg .............. photo-1595467959554-9ffcbf37f10f
+  cat-doplnky.jpg ............. photo-1608070102766-80f61bf9d7e6
+  wedding-bride-bouquet.jpg ... photo-1521543832500-49e69fb2bea2
+  ig-1.jpg … ig-6.jpg ......... see Instagram section
+  To swap: put files into /img/ and replace the whole src/srcset with "img/<name>.jpg".
+  ======================================================================
+-->
+
+<style>
+:root{
+  --gold:#B89A7A;
+  --gold-deep:#7A5F43;      /* gold for small text: AA on cream */
+  --cream:#F7F3EE;
+  --cream-2:#EFE8DF;
+  --white:#FFFFFF;
+  --rose:#F2C4CE;
+  --lilac:#C9A8D8;
+  --pine:#2F4A2E;
+  --pine-2:#243A23;
+  --ink:#2B2522;
+  --ink-soft:#5A4F49;
+  --xmas-red:#C0262D;
+
+  --serif:"Cormorant Garamond", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --sans:Manrope, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* fluid scale: 375px → 2560px */
+  --fs-body:clamp(16px, 0.55vw + 12px, 22px);
+  --fs-h2:clamp(36px, 3.6vw, 96px);
+  --fs-h3:clamp(22px, 1.4vw, 36px);
+  --fs-eyebrow:clamp(12px, 0.6vw, 16px);
+  --fs-small:clamp(13.5px, 0.75vw, 18px);
+  --space-section:clamp(64px, 8vw, 200px);
+  --radius:clamp(12px, 1vw, 24px);
+
+  --r:calc(var(--radius) * .75);
+  --r-lg:var(--radius);
+  --wrap-w:min(92vw, 2200px);
+  --pad:clamp(16px, 4vw, 80px);
+  --header-h:clamp(68px, 4.4vw, 108px);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 12px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 var(--fs-body)/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0;letter-spacing:-.005em}
+p{margin:0;max-width:62ch}
+/* fluid container; on phones it is full width with a 16px gutter instead of 92vw + padding */
+.wrap{width:100%;margin-inline:auto;padding-inline:var(--pad)}
+@media (min-width:768px){.wrap{width:var(--wrap-w)}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:var(--cream);padding:10px 14px;border-radius:10px;z-index:100;text-decoration:none}
+.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--gold-deep);outline-offset:3px;border-radius:6px}
+
+/* ---------- shared bits ---------- */
+.eyebrow{display:inline-flex;align-items:center;gap:.8em;font:600 var(--fs-eyebrow)/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-deep)}
+.eyebrow::before{content:"";width:clamp(28px,2.2vw,56px);height:1px;background:var(--gold)}
+.section{padding:var(--space-section) 0}
+.section-head{margin-bottom:clamp(32px,3.2vw,84px)}
+.section-head h2,.wedding-copy h2,.ig-head h2{font-size:var(--fs-h2);max-width:22ch}
+.section-head h2{margin-top:.4em}
+.section-head h2 em{font-style:italic;color:var(--gold-deep)}
+.section-head p{margin-top:1em;color:var(--ink-soft);max-width:62ch}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold) 80%,transparent);opacity:.55;border:0;margin:0}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.65em;min-height:50px;padding:clamp(14px,1vw,22px) clamp(24px,2vw,44px);border-radius:999px;border:1px solid transparent;font:600 clamp(15px,0.9vw,20px)/1 var(--sans);letter-spacing:.01em;text-decoration:none;cursor:pointer;transition:background-color .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease),transform .25s var(--ease)}
+.btn:active{transform:translateY(1px)}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:var(--rose)}
+.btn-ghost{border-color:currentColor;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn-ink{background:var(--ink);color:var(--cream)}
+.btn-ink:hover{background:var(--pine)}
+.btn svg{width:1.15em;height:1.15em;flex:none}
+
+/* ---------- logo ---------- */
+.logo{display:inline-flex;align-items:center;text-decoration:none;--logo-mark:var(--gold);--logo-text:var(--ink)}
+.logo > svg{height:clamp(42px,2.7vw,68px);width:auto;display:block}
+.logo .l-main{font-family:var(--serif);font-weight:600;font-size:23px;letter-spacing:3.2px;fill:var(--logo-text)}
+.logo .l-script{font-family:var(--serif);font-style:italic;font-weight:500;font-size:21px;fill:var(--logo-mark)}
+
+/* ---------- header ---------- */
+.header{position:fixed;top:0;left:0;right:0;z-index:50;color:var(--ink)}
+.header::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(247,243,238,.9);-webkit-backdrop-filter:saturate(1.2) blur(12px);backdrop-filter:saturate(1.2) blur(12px);border-bottom:1px solid rgba(184,154,122,.35);box-shadow:0 6px 24px -18px rgba(43,37,34,.5)}
+.header .logo{--logo-text:currentColor}
+/* logo left · nav centred · CTA (or burger) right */
+.header-in{height:var(--header-h);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px}
+.header-in .logo{grid-column:1;justify-self:start}
+.nav{display:none;grid-column:2}
+.header-cta,.burger{grid-column:3;grid-row:1;justify-self:end}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:clamp(24px,2.2vw,56px)}
+.nav a{text-decoration:none;font-weight:500;font-size:clamp(15px,0.85vw,19px);position:relative;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav a:hover::after,.nav a.active::after{transform:scaleX(1)}
+.mnav li a.active{color:var(--gold-deep)}
+.header .btn{min-height:42px;padding:clamp(10px,.7vw,16px) clamp(18px,1.4vw,32px);font-size:clamp(14px,.8vw,18px)}
+.header-cta{display:none}
+.burger{width:46px;height:46px;border:1px solid rgba(184,154,122,.5);border-radius:12px;background:transparent;display:grid;place-items:center;cursor:pointer}
+.burger span{display:block;width:20px;height:1.5px;background:currentColor;position:relative;transition:background .2s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:1.5px;background:currentColor;transition:transform .3s var(--ease)}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+.mnav{position:fixed;inset:var(--header-h) 0 auto 0;background:var(--cream);border-bottom:1px solid rgba(184,154,122,.35);padding:8px var(--pad) 28px;transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .25s,transform .3s var(--ease),visibility 0s .3s;z-index:49;box-shadow:0 20px 40px -30px rgba(43,37,34,.5)}
+.mnav.open{opacity:1;transform:none;visibility:visible;transition:opacity .25s,transform .3s var(--ease)}
+.mnav ul{list-style:none;margin:0 0 20px;padding:0}
+.mnav li a{display:flex;justify-content:space-between;align-items:center;padding:16px 2px;border-bottom:1px solid rgba(184,154,122,.25);text-decoration:none;font:500 28px/1.1 var(--serif)}
+.mnav li a span{font:500 12px var(--sans);color:var(--gold-deep);letter-spacing:.14em}
+.mnav .btn{width:100%}
+
+@media (min-width:960px){
+  .nav{display:block}
+  .header-cta{display:inline-flex}
+  .burger,.mnav{display:none}
+}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:88svh;display:flex;align-items:flex-end;color:var(--white);isolation:isolate;overflow:hidden}
+.hero picture,.hero img.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(43,37,34,.45) 0%,rgba(43,37,34,.16) 16%,rgba(43,37,34,.22) 28%,rgba(43,37,34,.62) 55%,rgba(43,37,34,.86) 100%)}
+.hero h1,.hero-sub{text-shadow:0 2px 18px rgba(43,37,34,.45)}
+.hero-in{padding-top:calc(var(--header-h) + 52px);padding-bottom:clamp(40px,6vw,160px)}
+.hero .eyebrow{color:var(--cream)}
+.hero .eyebrow::before{background:var(--cream)}
+.hero h1{font-size:clamp(46px,4.4vw + 30px,168px);margin:.3em 0 .35em;max-width:12ch;text-wrap:balance}
+.hero h1 em{font-style:italic;color:var(--rose)}
+.hero-sub{max-width:42ch;color:rgba(255,255,255,.92)}
+.hero-status{display:inline-flex;align-items:center;gap:8px;margin-top:1.2em;padding:.6em 1em;border-radius:999px;background:rgba(43,37,34,.45);border:1px solid rgba(255,255,255,.22);font-size:var(--fs-small);font-weight:500;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.dot{width:8px;height:8px;border-radius:50%;background:#8FD19E;box-shadow:0 0 0 3px rgba(143,209,158,.25)}
+.dot.closed{background:#E8A0A0;box-shadow:0 0 0 3px rgba(232,160,160,.25)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:clamp(12px,1vw,20px);margin-top:clamp(28px,2vw,48px)}
+.hero-ctas .btn{flex:1 1 220px}
+@media (min-width:640px){.hero-ctas .btn{flex:0 0 auto}}
+
+/* ---------- strip of facts under hero ---------- */
+.facts{background:var(--white);border-bottom:1px solid rgba(184,154,122,.25)}
+.facts ul{list-style:none;margin-block:0;display:grid;grid-template-columns:repeat(2,1fr)}
+.facts li{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;padding:clamp(16px,1.6vw,36px) 10px;font-size:clamp(13.5px,.85vw,19px);font-weight:500;color:var(--ink-soft)}
+.facts li:nth-child(even){border-left:1px solid rgba(184,154,122,.4)}
+.facts li:nth-child(n+3){border-top:1px solid rgba(184,154,122,.4)}
+.facts svg{width:clamp(20px,1.4vw,32px);height:clamp(20px,1.4vw,32px);flex:none;stroke:var(--gold);fill:none;stroke-width:1.4}
+@media (min-width:768px){
+  .facts ul{grid-template-columns:repeat(4,1fr)}
+  .facts li{flex-direction:row;gap:12px}
+  .facts li:nth-child(n+2){border-left:1px solid rgba(184,154,122,.4)}
+  .facts li:nth-child(n+3){border-top:0}
+}
+
+/* ---------- seasonal / christmas ---------- */
+.xmas{background:var(--pine);color:var(--cream);position:relative;overflow:hidden}
+.xmas-snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.xmas-bg{position:absolute;inset:-48px 0;background:radial-gradient(60% 50% at 100% 0%,rgba(192,38,45,.22),transparent 70%),radial-gradient(50% 40% at 0% 100%,rgba(184,154,122,.18),transparent 70%);pointer-events:none}
+.xmas .wrap{position:relative}
+.xmas .eyebrow{color:var(--rose)}
+.xmas .eyebrow::before{background:var(--xmas-red);height:2px}
+.xmas .section-head h2 em{color:var(--rose)}
+.xmas-intro{color:rgba(247,243,238,.82)}
+.xmas-badge{display:inline-block;margin-left:.5em;padding:.45em .9em;border-radius:999px;background:var(--xmas-red);color:var(--white);font:700 var(--fs-eyebrow)/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;vertical-align:middle}
+/* layout: title / intro / cards / CTA stacked; ≥1200px title left, intro + CTA right (bottom-aligned), cards full width */
+.xmas-layout{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "intro" "cards" "cta";row-gap:clamp(16px,1.6vw,32px)}
+.xmas-title{grid-area:title;margin:0}
+.xmas-intro{grid-area:intro}
+.wreaths{grid-area:cards;margin-top:clamp(16px,2vw,40px)}
+.xmas-cta{grid-area:cta;margin-top:clamp(12px,1.5vw,28px);display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
+@media (min-width:1200px){
+  .xmas-layout{grid-template-columns:1fr 1fr;grid-template-areas:"title intro" "title cta" "cards cards";column-gap:clamp(40px,5vw,140px);align-items:end}
+  .xmas-cta{margin-top:0}
+  .wreaths{margin-top:clamp(40px,3.5vw,90px)}
+}
+.wreaths{display:grid;gap:clamp(16px,2vw,48px);grid-template-columns:repeat(3,1fr)}
+.wreath{position:relative;isolation:isolate;background:rgba(47,74,46,.55);border:1px solid rgba(247,243,238,.14);border-radius:var(--r-lg);display:flex;flex-direction:column;scroll-snap-align:center}
+.wreath-img{aspect-ratio:4/5;overflow:hidden;background:var(--pine-2);border-radius:calc(var(--r-lg) - 1px) calc(var(--r-lg) - 1px) 0 0}
+.wreath-img img{width:100%;height:100%;object-fit:cover}
+.wreath-body{padding:clamp(18px,1.6vw,36px);display:flex;flex-direction:column;gap:.5em;flex:1}
+.wreath h3{font-size:var(--fs-h3);color:var(--white)}
+.wreath p{font-size:var(--fs-body);color:rgba(247,243,238,.82)}
+.wreath .price{margin-top:auto;padding-top:.6em;font-weight:700;font-size:clamp(18px,1.25vw,30px);color:var(--white);display:flex;align-items:center;gap:.5em}
+.wreath .price::before{content:"";width:.9em;height:2px;background:var(--xmas-red)}
+/* mobile: horizontal scroll-snap carousel, cards 85vw */
+@media (max-width:767px){
+  .wreaths{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:85vw;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:var(--pad);margin-inline:calc(var(--pad) * -1);padding:8px var(--pad) 28px;scrollbar-width:none}
+  .wreaths::-webkit-scrollbar{display:none}
+  .wreath{scroll-snap-align:start}
+  .xmas .wreaths::before{inset:0}
+}
+.btn-red{background:var(--xmas-red);color:var(--white)}
+.btn-red:hover{background:#A51F25}
+.xmas-cta small{color:rgba(247,243,238,.75);font-size:var(--fs-small)}
+
+/* ---------- categories ---------- */
+.cats{display:grid;gap:clamp(14px,1.6vw,40px);grid-template-columns:1fr 1fr}
+.cat{position:relative;isolation:isolate;border-radius:var(--r-lg);background:var(--white);text-decoration:none;color:var(--ink);display:flex;flex-direction:column;border:1px solid rgba(184,154,122,.22)}
+.cat-img{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--cream-2);border-radius:calc(var(--r-lg) - 1px) calc(var(--r-lg) - 1px) 0 0}
+.cat-img img{width:100%;height:100%;object-fit:cover}
+.cat-body{padding:clamp(14px,1.4vw,32px);background:var(--white);flex:1;border-radius:0 0 calc(var(--r-lg) - 1px) calc(var(--r-lg) - 1px)}
+.cat h3{font-size:var(--fs-h3)}
+.cat p{font-size:var(--fs-small);color:var(--ink-soft);margin-top:.35em;line-height:1.5}
+.cat .tag{position:absolute;z-index:2;top:clamp(12px,1vw,24px);left:clamp(12px,1vw,24px);background:var(--rose);color:var(--ink);font:600 var(--fs-eyebrow)/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:.5em .9em;border-radius:999px}
+.cat.wide{grid-column:1 / -1}
+.cat.wide .cat-img{aspect-ratio:16/9}
+@media (min-width:768px){
+  .cats{grid-template-columns:repeat(6,1fr)}
+  .cat{grid-column:span 2}
+  .cat.wide{grid-column:span 3}
+  .cat.wide .cat-img{aspect-ratio:3/2}
+}
+@media (min-width:1400px){
+  .cat.wide .cat-img{aspect-ratio:16/9}
+  .cat-img{aspect-ratio:1/1}
+}
+
+/* ---------- prices ---------- */
+.prices-bg{background:var(--white)}
+.prices-grid{display:grid;gap:clamp(36px,3vw,80px)}
+@media (min-width:900px){.prices-grid{grid-template-columns:1fr 1.25fr;align-items:start;gap:clamp(48px,4vw,120px)}}
+.price-table{width:100%;border-collapse:collapse}
+.price-table caption{text-align:left;font:600 var(--fs-eyebrow) var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-deep);padding-bottom:.8em}
+.price-table th,.price-table td{padding:clamp(14px,1.1vw,26px) 0;border-bottom:1px solid rgba(184,154,122,.3);text-align:left;vertical-align:baseline}
+.price-table th{font:500 clamp(20px,1.3vw,32px)/1.2 var(--serif);padding-right:16px}
+.price-table th small{display:block;font:400 var(--fs-small)/1.4 var(--sans);color:var(--ink-soft);margin-top:3px}
+.price-table td{text-align:right;white-space:nowrap;font-weight:600;font-size:clamp(15px,.95vw,21px);font-variant-numeric:tabular-nums}
+/* ≥1200px: intro left, price rows flow in two columns on the right (ARIA roles keep table semantics) */
+@media (min-width:1200px){
+  .prices-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.8fr)}
+  .price-table,.price-table tbody{display:block}
+  .price-table tbody{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(40px,4vw,110px)}
+  .price-table caption{display:block}
+  .price-table tr{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid rgba(184,154,122,.3)}
+  .price-table th,.price-table td{border-bottom:0}
+}
+.divider{display:flex;justify-content:center;padding:clamp(18px,3vw,64px) var(--pad);color:var(--gold)}
+.divider svg{width:min(100%,clamp(320px,30vw,820px));height:auto;opacity:.6}
+.price-note{margin-top:1.2em;font-size:var(--fs-small);color:var(--ink-soft)}
+.price-aside{background:var(--cream);border-radius:var(--r-lg);padding:clamp(24px,2vw,52px);border:1px solid rgba(184,154,122,.25)}
+.price-aside h3{font-size:calc(var(--fs-h3) * 1.2);margin-bottom:.35em}
+.price-aside ul{margin:1em 0 1.4em;padding:0;list-style:none;display:grid;gap:.6em}
+.price-aside li{display:flex;gap:10px}
+.price-aside li::before{content:"";flex:none;width:7px;height:7px;margin-top:.7em;border-radius:50%;background:var(--rose);box-shadow:0 0 0 3px rgba(242,196,206,.4)}
+
+/* ---------- weddings ---------- */
+.wedding{display:grid;gap:clamp(36px,5vw,140px);align-items:center}
+.wedding-media{position:relative}
+.wedding-media .frame{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/5}
+.wedding-media img{width:100%;height:100%;object-fit:cover}
+.wedding-media::before{content:"";position:absolute;inset:-12px 12px 12px -12px;border:1px solid var(--gold);border-radius:calc(var(--r-lg) + 6px);z-index:-1}
+.wedding-media .chip{position:absolute;right:-6px;bottom:clamp(22px,2vw,48px);background:var(--white);border-radius:var(--r);padding:.9em 1.2em;box-shadow:0 14px 34px -20px rgba(43,37,34,.5);font-size:var(--fs-small);line-height:1.35;max-width:16em}
+.wedding-media .chip strong{display:block;font:500 1.5em/1.1 var(--serif);color:var(--ink)}
+.wedding-copy h2{margin:.4em 0 .45em}
+.wedding-copy h2 em{font-style:italic;color:var(--gold-deep)}
+.wedding-copy p{color:var(--ink-soft);max-width:62ch}
+.steps{list-style:none;margin:1.5em 0 1.9em;padding:0;display:grid;gap:.9em;counter-reset:s;max-width:62ch}
+.steps li{display:grid;grid-template-columns:2.4em 1fr;gap:12px;align-items:start;counter-increment:s}
+.steps li::before{content:counter(s,decimal-leading-zero);font:500 1.4em/1.25 var(--serif);color:var(--gold-deep)}
+.steps strong{display:block;font-weight:600}
+.steps span{font-size:var(--fs-small);color:var(--ink-soft)}
+/* image column takes 55% */
+@media (min-width:900px){.wedding{grid-template-columns:minmax(0,55fr) minmax(0,45fr)}}
+@media (min-width:1400px){.wedding-media .frame{aspect-ratio:5/4}.wedding-media img{object-position:center 60%}}
+
+/* ---------- reviews ---------- */
+.reviews-bg{background:var(--cream-2)}
+.reviews{display:grid;gap:clamp(16px,1.6vw,40px)}
+@media (min-width:820px){.reviews{grid-template-columns:repeat(3,1fr)}}
+.review{background:var(--white);border-radius:var(--r-lg);padding:clamp(24px,2vw,52px);border:1px solid rgba(184,154,122,.22);display:flex;flex-direction:column;gap:18px;position:relative}
+.review::before{content:"\201C";position:absolute;top:6px;right:18px;font:500 80px/1 var(--serif);color:var(--rose)}
+.review blockquote{margin:0;font:italic 400 clamp(21px,1.35vw,32px)/1.4 var(--serif);color:var(--ink)}
+.review footer{margin-top:auto;display:flex;align-items:center;gap:12px;font-size:var(--fs-small)}
+.review .avatar{width:40px;height:40px;border-radius:50%;background:var(--rose);display:grid;place-items:center;font:600 15px var(--serif);color:var(--ink)}
+.review footer span{display:block;color:var(--ink-soft);font-size:12.5px}
+
+/* ---------- instagram ---------- */
+.ig-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px;margin-bottom:clamp(28px,2.4vw,60px)}
+.ig-head h2{margin-top:.4em}
+.ig-handle{font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:8px;border-bottom:1px solid var(--gold);padding-bottom:3px}
+.ig-handle svg{width:1.1em;height:1.1em}
+/* grid sits outside .wrap: contained below 1400px, edge-to-edge above */
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;width:100%;margin-inline:auto;padding-inline:var(--pad)}
+@media (min-width:768px){.ig-grid{width:var(--wrap-w);grid-template-columns:repeat(6,1fr);gap:10px}}
+@media (min-width:1400px){.ig-grid{width:100%;padding-inline:0;gap:4px}.ig-grid a{border-radius:0}}
+.ig-grid a{position:relative;display:block;aspect-ratio:1;border-radius:10px;isolation:isolate}
+.ig-clip{display:block;width:100%;height:100%;overflow:hidden;border-radius:inherit;background:var(--cream-2)}
+.ig-grid img{width:100%;height:100%;object-fit:cover}
+.ig-grid a::after{content:"";position:absolute;inset:0;border-radius:inherit;background:rgba(242,196,206,.25);opacity:0;transition:opacity .4s;pointer-events:none}
+
+/* ---------- contact ---------- */
+.contact-bg{background:var(--white)}
+.contact{display:grid;gap:28px}
+@media (min-width:960px){.contact{grid-template-columns:1.1fr .9fr;gap:clamp(40px,3vw,80px);align-items:start}}
+.card{background:var(--cream);border:1px solid rgba(184,154,122,.28);border-radius:var(--r-lg);padding:clamp(22px,2.6vw,64px)}
+.form h3,.info h3{font-size:calc(var(--fs-h3) * 1.2);margin-bottom:.25em}
+.form .form-inner > p{color:var(--ink-soft);font-size:var(--fs-small);margin-bottom:1.4em}
+.fgrid{display:grid;gap:clamp(14px,1vw,24px)}
+@media (min-width:600px){.fgrid{grid-template-columns:1fr 1fr}.fgrid .full{grid-column:1 / -1}}
+.field label{display:block;font-size:clamp(13px,.75vw,17px);font-weight:600;margin-bottom:6px;color:var(--ink)}
+.field label .opt{font-weight:400;color:var(--ink-soft)}
+.field input,.field select,.field textarea{width:100%;min-height:clamp(50px,3vw,64px);padding:.7em .9em;border-radius:var(--r);border:1px solid rgba(122,95,67,.35);background:var(--white);font-size:clamp(16px,.85vw,19px);transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%237A5F43' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:40px}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold-deep);box-shadow:0 0 0 3px rgba(184,154,122,.25)}
+.field input[aria-invalid="true"]{border-color:#B3261E}
+.form .btn{margin-top:20px;width:100%}
+.form-legal{font-size:12.5px;color:var(--ink-soft);margin-top:12px;text-align:center}
+.thanks{display:none;text-align:center;padding:30px 6px}
+.thanks svg{width:64px;height:64px;margin:0 auto 14px}
+.thanks h3{font-size:34px}
+.thanks p{color:var(--ink-soft);margin:8px auto 22px;max-width:36ch}
+.form.sent .form-inner{display:none}
+.form.sent .thanks{display:block;animation:fadeUp .6s var(--ease) both}
+
+.info{display:flex;flex-direction:column;gap:20px}
+.status{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:var(--fs-small);padding:8px 14px;border-radius:999px;background:var(--white);border:1px solid rgba(184,154,122,.35);align-self:flex-start}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:9px 0;border-bottom:1px dashed rgba(184,154,122,.4)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.today td{color:var(--gold-deep)}
+.hours tr.today td:first-child::after{content:" · dnes";font-weight:400;font-size:13px}
+.addr{font-style:normal;line-height:1.6}
+.addr strong{display:block;font:500 var(--fs-h3)/1.2 var(--serif);margin-bottom:4px}
+.contact-links{display:grid;gap:10px}
+.contact-links a{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:500;padding:12px 14px;border-radius:12px;background:var(--white);border:1px solid rgba(184,154,122,.25);transition:border-color .2s,background .2s}
+.contact-links a:hover{border-color:var(--gold);background:#FFF9FA}
+.contact-links svg{width:20px;height:20px;stroke:var(--gold-deep);fill:none;stroke-width:1.6;flex:none}
+.map{border-radius:var(--r-lg);overflow:hidden;border:1px solid rgba(184,154,122,.3);aspect-ratio:4/3;background:var(--cream-2);margin-top:28px}
+@media (min-width:960px){.map{aspect-ratio:21/8}}
+.map iframe{width:100%;height:100%;border:0;display:block;filter:saturate(.75) sepia(.08)}
+
+/* ---------- footer ---------- */
+.footer{background:var(--pine);color:var(--cream);padding:64px 0 calc(28px + env(safe-area-inset-bottom))}
+.footer .logo{--logo-mark:var(--gold);--logo-text:var(--cream)}
+.footer .logo > svg{height:clamp(52px,3.2vw,80px)}
+.fgrid-foot{display:grid;gap:34px}
+@media (min-width:820px){.fgrid-foot{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+.footer{padding-top:clamp(64px,5vw,140px)}
+.footer h4{font:600 var(--fs-eyebrow) var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#DCC7AC;margin:0 0 14px}
+@media (max-width:959px){.footer{padding-bottom:calc(96px + env(safe-area-inset-bottom))}}
+.footer p,.footer li,.footer address{font-size:var(--fs-small);color:rgba(247,243,238,.85);font-style:normal;line-height:1.7}
+.footer ul{list-style:none;margin:0;padding:0}
+.footer a{text-decoration:none}
+.footer a:hover{color:var(--rose)}
+.footer .tagline{margin-top:14px;max-width:30ch}
+.foot-bottom{margin-top:48px;padding-top:20px;border-top:1px solid rgba(184,154,122,.3);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:clamp(13px,.7vw,16px);color:rgba(247,243,238,.65)}
+
+/* ---------- floating mobile actions ---------- */
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;display:flex;gap:10px;align-items:center;transform:translateY(120%);opacity:0;transition:transform .4s var(--ease),opacity .3s}
+.fab.show{transform:none;opacity:1}
+.fab a{display:inline-flex;align-items:center;gap:8px;height:52px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;box-shadow:0 12px 28px -12px rgba(43,37,34,.55)}
+.fab .fab-ig{padding:0 18px 0 14px;background:var(--ink);color:var(--cream)}
+.fab .fab-call{width:52px;justify-content:center;background:var(--gold);color:var(--ink)}
+.fab svg{width:22px;height:22px}
+@media (min-width:960px){.fab{display:none}}
+
+/* =====================================================================
+   EFFECTS + KEYFRAMES
+   All motion lives in this block. Each effect is numbered to match the
+   EFFECTS <script> at the end of <body>; delete both parts to remove one.
+   Only transform / opacity are animated (exceptions noted).
+   ===================================================================== */
+
+/* -- keyframes -- */
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes kenBurns{from{transform:scale(1)}to{transform:scale(1.08)}}
+@keyframes wordIn{from{opacity:0;transform:translateY(.32em)}to{opacity:1;transform:none}}
+@keyframes petalFall{from{transform:translate3d(0,-8vh,0)}to{transform:translate3d(var(--drift,0px),104vh,0)}}
+@keyframes petalSway{0%,100%{transform:translateX(-12px) rotate(var(--r0,0deg))}50%{transform:translateX(12px) rotate(calc(var(--r0,0deg) + 140deg))}}
+@keyframes lotusDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}   /* stroke-dashoffset: requested exception */
+@keyframes candleGlow{0%,100%{opacity:.35}50%{opacity:.85}}
+
+/* -- 1. Hero: Ken Burns, word reveal, petals -- */
+.hero-img{animation:kenBurns 20s ease-in-out infinite alternate;transform-origin:60% 40%;will-change:transform}
+.hero-in{position:relative;z-index:1}
+.hero-in > *{animation:fadeUp 1s var(--ease) both}
+.hero-in > *:nth-child(3){animation-delay:.5s}
+.hero-in > *:nth-child(4){animation-delay:.6s}
+.hero-in > *:nth-child(5){animation-delay:.7s}
+.hero-in > h1{animation:none}
+.js .hero h1:not(.split){opacity:0}
+.hero h1 .w{display:inline-block;animation:wordIn .9s var(--ease) both;animation-delay:calc(.15s + var(--i) * 80ms)}
+.petals{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.petal{position:absolute;top:0;left:var(--x);width:var(--s);animation:petalFall var(--dur) linear var(--delay) infinite;will-change:transform}
+.petal svg{display:block;width:100%;height:auto;opacity:var(--o);animation:petalSway var(--sway) ease-in-out var(--delay) infinite}
+.hero.paused .hero-img,.hero.paused .petal,.hero.paused .petal svg{animation-play-state:paused}
+
+/* -- 2. Logo: lotus draws itself, then "flowers" fades in -- */
+.lotus-draw path{stroke-dasharray:1;animation:lotusDraw 1.5s cubic-bezier(.45,0,.2,1) both}
+.lotus-draw path:nth-child(2),.lotus-draw path:nth-child(3){animation-delay:.12s}
+.lotus-draw path:nth-child(4),.lotus-draw path:nth-child(5){animation-delay:.24s}
+.lotus-draw path:nth-child(6){animation-delay:.4s}
+.lotus-draw path:nth-child(7){animation-delay:.5s}
+.logo-anim .l-script{animation:fadeIn 1s ease 1.4s both}
+
+/* -- 3. Scroll reveals (stagger delay --rd set by JS) + heading gold line -- */
+/* uses the `translate` property (not `transform`) so card hover lifts still compose with it */
+.js .reveal{opacity:0;translate:0 24px;transition:opacity .9s var(--ease) var(--rd,0ms),translate .9s var(--ease) var(--rd,0ms),transform .5s var(--ease)}
+.js .reveal.in{opacity:1;translate:none}
+.section-head h2::after,.wedding-copy h2::after,.ig-head h2::after{content:"";display:block;width:72px;height:1px;margin-top:18px;background:var(--gold);transform-origin:left center}
+.js .reveal h2::after{transform:scaleX(0);transition:transform 1.2s var(--ease) .35s}
+.js .reveal.in h2::after{transform:scaleX(1)}
+
+/* -- 4. Parallax: transform set by JS (desktop only) -- */
+[data-parallax]{will-change:transform}
+
+/* -- 5. Cards: lift, warm shadow (opacity of a pseudo-element), image zoom, "Zobrazit" overlay -- */
+.cat,.wreath,.ig-grid a{transition:transform .5s var(--ease)}
+.cat::before,.wreath::before,.ig-grid a::before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;pointer-events:none;box-shadow:0 24px 44px -22px rgba(184,154,122,.85),0 10px 20px -14px rgba(184,154,122,.55);opacity:0;transition:opacity .5s var(--ease)}
+.cat-img img,.wreath-img img,.ig-clip img{transition:transform .9s var(--ease)}
+.cat-cta{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;gap:8px;padding:14px;background:rgba(247,243,238,.94);font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink);transform:translateY(101%);transition:transform .45s var(--ease)}
+.cat-cta svg{width:16px;height:16px}
+@media (hover:hover){
+  .cat:hover,.wreath:hover,.ig-grid a:hover{transform:translateY(-4px)}
+  .cat:hover::before,.wreath:hover::before,.ig-grid a:hover::before,.ig-grid a:hover::after{opacity:1}
+  .cat:hover .cat-img img,.wreath:hover .wreath-img img,.ig-grid a:hover img{transform:scale(1.05)}
+  .cat:hover .cat-cta{transform:none}
+}
+@media (hover:none){
+  .cat:active,.wreath:active,.ig-grid a:active{transform:translateY(-4px)}
+  .cat:active::before,.wreath:active::before,.ig-grid a:active::before,.ig-grid a:active::after{opacity:1}
+  .cat:active .cat-img img,.wreath:active .wreath-img img,.ig-grid a:active img{transform:scale(1.05)}
+  .cat:active .cat-cta{transform:none}
+}
+
+/* -- 6. Christmas: candle glow behind wreath cards (snow is a <canvas>, see JS) -- */
+.wreaths{position:relative;isolation:isolate}
+.wreaths::before{content:"";position:absolute;inset:-14% -6%;z-index:-1;pointer-events:none;opacity:.55;
+  background:radial-gradient(38% 55% at 50% 55%,rgba(255,190,110,.30),transparent 70%),radial-gradient(28% 45% at 16% 50%,rgba(192,38,45,.22),transparent 70%),radial-gradient(28% 45% at 84% 50%,rgba(192,38,45,.22),transparent 70%);
+  animation:candleGlow 3s ease-in-out infinite}
+
+/* -- 7. Buttons: shine sweep on gold buttons; magnetic hero CTA (JS) -- */
+.btn-gold{position:relative;overflow:hidden;isolation:isolate}
+.btn-gold::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 25%,rgba(255,255,255,.6) 50%,transparent 75%);transform:translateX(-110%);transition:transform .9s var(--ease)}
+@media (hover:hover){.btn-gold:hover::after{transform:translateX(110%)}}
+.magnetic{transition:transform .35s var(--ease)}
+
+/* -- 8. Header: transparent over hero, cream after 60px (fade of a pseudo-element).
+        Text colour swaps cream -> ink (paint only, no layout). -- */
+.header::before{opacity:0;transition:opacity .45s var(--ease)}
+.header.scrolled::before,.header.menu-open::before,html:not(.js) .header::before{opacity:1}
+.js .header:not(.scrolled):not(.menu-open){color:var(--cream)}
+.header,.header .l-main{transition:color .45s var(--ease),fill .45s var(--ease)}
+
+/* -- 10. Cursor, progress bar -- */
+.progress{position:fixed;top:0;left:0;right:0;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:0 50%;z-index:60;pointer-events:none}
+/* hidden (and parked off-screen) until the first mousemove; never shown on touch */
+.cursor-dot,.cursor-ring{position:fixed;top:0;left:0;z-index:200;pointer-events:none;border-radius:50%;opacity:0;visibility:hidden;transform:translate3d(-200px,-200px,0);transition:opacity .3s,visibility 0s .3s}
+.cursor-dot{width:6px;height:6px;margin:-3px 0 0 -3px;background:var(--gold)}
+.cursor-ring{width:34px;height:34px;margin:-17px 0 0 -17px;border:1px solid var(--gold)}
+.cursor-on .cursor-dot,.cursor-on .cursor-ring{visibility:visible;transition:opacity .3s}
+.cursor-on .cursor-dot{opacity:1}
+.cursor-on .cursor-ring{opacity:.75}
+@media (hover:none),(pointer:coarse){.cursor-dot,.cursor-ring{display:none !important}}
+html.has-cursor,html.has-cursor *{cursor:none}
+html.has-cursor :is(input,textarea,select){cursor:auto}
+
+/* -- Reduced motion: no keyframes, no movement; reveals become a plain fade -- */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition-duration:.001ms !important;transition-delay:0s !important}
+  .js .reveal{translate:none !important;transition:opacity .7s ease !important}
+  .js .hero h1{opacity:1 !important}
+  .petals,.xmas-snow,.cursor-dot,.cursor-ring{display:none !important}
+  .cat,.wreath,.ig-grid a,.magnetic,.cat-img img,.wreath-img img,.ig-clip img{transform:none !important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Přeskočit na obsah</a>
+
+<!-- SVG sprite: lotus mark + icons -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="lotus" viewBox="0 0 64 56">
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M32 6c6.5 7.5 6.5 23 0 34-6.5-11-6.5-26.5 0-34z"/>
+      <path d="M32 40c-8.5-3-14-11.5-14-21.5 7.5 2 13 10.5 14 21.5z"/>
+      <path d="M32 40c8.5-3 14-11.5 14-21.5-7.5 2-13 10.5-14 21.5z"/>
+      <path d="M32 40c-11 .5-20.5-4-25-13 10-2.5 19.5 3 25 13z"/>
+      <path d="M32 40c11 .5 20.5-4 25-13-10-2.5-19.5 3-25 13z"/>
+      <path d="M14 46.5q18 5 36 0"/>
+      <path d="M22 51q10 2.6 20 0"/>
+    </g>
+  </symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".9" fill="currentColor" stroke="none"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M5 3.5h3.2l1.6 4.2-2.1 1.4a11 11 0 0 0 5.2 5.2l1.4-2.1 4.2 1.6V17a2.5 2.5 0 0 1-2.7 2.5C9.6 19 5 14.4 4.5 6.2A2.5 2.5 0 0 1 5 3.5z"/></symbol>
+  <symbol id="divider" viewBox="0 0 600 40">
+    <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M30 22C90 22 120 12 170 16s80 10 112 4"/>
+      <path d="M570 22c-60 0-90-10-140-6s-80 10-112 4"/>
+      <path d="M110 18q10-12 22-10-8 10-22 10zM200 19q10 10 22 8-8-10-22-8z"/>
+      <path d="M490 18q-10-12-22-10 8 10 22 10zM400 19q-10 10-22 8 8-10 22-8z"/>
+      <path d="M300 7c4.5 5 4.5 12 0 17-4.5-5-4.5-12 0-17zM300 24c-5-2-9-7-9-12 5 1 8 6 9 12zM300 24c5-2 9-7 9-12-5 1-8 6-9 12z"/>
+    </g>
+    <circle cx="300" cy="31" r="1.4" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="top">
+  <div class="wrap header-in">
+    <a class="logo" href="#top" aria-label="Sadlovsky flowers, květinářství, na začátek stránky">
+      <svg class="logo-anim" viewBox="0 0 214 56" aria-hidden="true">
+        <!-- Lotus inlined here (not <use>) so it can draw itself on load -->
+        <svg class="lotus-draw" x="0" y="2" width="52" height="46" viewBox="0 0 64 56" style="color:var(--logo-mark)">
+          <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path pathLength="1" d="M32 6c6.5 7.5 6.5 23 0 34-6.5-11-6.5-26.5 0-34z"/>
+            <path pathLength="1" d="M32 40c-8.5-3-14-11.5-14-21.5 7.5 2 13 10.5 14 21.5z"/>
+            <path pathLength="1" d="M32 40c8.5-3 14-11.5 14-21.5-7.5 2-13 10.5-14 21.5z"/>
+            <path pathLength="1" d="M32 40c-11 .5-20.5-4-25-13 10-2.5 19.5 3 25 13z"/>
+            <path pathLength="1" d="M32 40c11 .5 20.5-4 25-13-10-2.5-19.5 3-25 13z"/>
+            <path pathLength="1" d="M14 46.5q18 5 36 0"/>
+            <path pathLength="1" d="M22 51q10 2.6 20 0"/>
+          </g>
+        </svg>
+        <text class="l-main" x="60" y="29">SADLOVSKY</text>
+        <text class="l-script" x="207" y="50" text-anchor="end">flowers</text>
+      </svg>
+    </a>
+    <nav class="nav" aria-label="Hlavní navigace">
+      <ul>
+        <li><a href="#kytice">Kytice</a></li>
+        <li><a href="#svatby">Svatby</a></li>
+        <li><a href="#vanoce">Vánoce</a></li>
+        <li><a href="#cenik">Ceník</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-gold header-cta" href="#objednavka">Objednat kytici</a>
+    <button class="burger" type="button" aria-label="Otevřít menu" aria-expanded="false" aria-controls="mnav"><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav">
+  <ul>
+    <li><a href="#kytice">Kytice <span>01</span></a></li>
+    <li><a href="#svatby">Svatby <span>02</span></a></li>
+    <li><a href="#vanoce">Vánoce <span>03</span></a></li>
+    <li><a href="#cenik">Ceník <span>04</span></a></li>
+    <li><a href="#kontakt">Kontakt <span>05</span></a></li>
+  </ul>
+  <a class="btn btn-gold" href="#objednavka">Objednat kytici</a>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" aria-labelledby="hero-title">
+  <!-- REPLACE with client photo: hero-bouquet.jpg -->
+  <img class="hero-img"
+    src="https://images.unsplash.com/photo-1523693916903-027d144a2b7d?auto=format&fit=crop&w=800&q=70"
+    srcset="https://images.unsplash.com/photo-1523693916903-027d144a2b7d?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1523693916903-027d144a2b7d?auto=format&fit=crop&w=1080&q=70 1080w, https://images.unsplash.com/photo-1523693916903-027d144a2b7d?auto=format&fit=crop&w=1800&q=70 1800w, https://images.unsplash.com/photo-1523693916903-027d144a2b7d?auto=format&fit=crop&w=2600&q=70 2600w"
+    sizes="100vw" width="1800" height="1200" fetchpriority="high" decoding="async"
+    alt="hero-bouquet: kytice růžových a bílých růží">
+  <div class="wrap hero-in">
+    <span class="eyebrow">Květinářství · Praha 9</span>
+    <h1 id="hero-title">Čerstvé květiny z <em>Černého Mostu</em></h1>
+    <p class="hero-sub">Kytice, které vážeme ručně a s láskou. Najdete nás v OD Hasso, Po–Pá 9–19, So 9–13.</p>
+    <p class="hero-status" aria-live="polite"><span class="dot" data-dot></span><span data-open-status>Otevírací doba Po–Pá 9–19</span></p>
+    <div class="hero-ctas">
+      <a class="btn btn-gold" href="#objednavka">Objednat kytici <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-ghost" href="#kontakt">Navštivte nás v OD Hasso</a>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.5-7-11a7 7 0 0 1 14 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>OD Hasso, Černý Most</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Kytice na počkání</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20c-4-3-8-6-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 4-4 7-8 10z"/></svg>Svatební floristika</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="3.5"/></svg>Adventní věnce</li>
+  </ul>
+</div>
+
+<!-- ============ SEASONAL: CHRISTMAS ============ -->
+<!-- Seasonal block: show Nov–Dec, hide or replace (e.g. Valentýn, Den matek) the rest of the year -->
+<section class="xmas section" id="vanoce" aria-labelledby="xmas-title">
+  <div class="xmas-bg" data-parallax aria-hidden="true"></div>
+  <canvas class="xmas-snow" aria-hidden="true"></canvas>
+  <div class="wrap xmas-layout">
+    <div class="section-head xmas-title reveal">
+      <span class="eyebrow">Prosinec</span>
+      <h2 id="xmas-title">Adventní a <em>vánoční věnce</em> <span class="xmas-badge">Novinka</span></h2>
+    </div>
+    <p class="xmas-intro reveal">Věnce vážeme z čerstvého chvojí, se sušeným pomerančem, šiškami a svíčkami. Každý je originál. Rezervujte si ten svůj včas.</p>
+    <div class="wreaths">
+      <article class="wreath reveal" data-d="1">
+        <div class="wreath-img">
+          <!-- REPLACE with client photo: xmas-wreath-dried-orange.jpg -->
+          <img loading="lazy" decoding="async" width="800" height="1000"
+            src="https://images.unsplash.com/photo-1765911738147-a8a3e9145aa1?auto=format&fit=crop&w=640&h=800&q=70"
+            srcset="https://images.unsplash.com/photo-1765911738147-a8a3e9145aa1?auto=format&fit=crop&w=480&h=600&q=70 480w, https://images.unsplash.com/photo-1765911738147-a8a3e9145aa1?auto=format&fit=crop&w=800&h=1000&q=70 800w, https://images.unsplash.com/photo-1765911738147-a8a3e9145aa1?auto=format&fit=crop&w=1200&h=1500&q=70 1200w"
+            sizes="(min-width:768px) 31vw, 85vw"
+            alt="xmas-wreath-dried-orange: rustikální věnec se sušeným ovocem a šiškami">
+        </div>
+        <div class="wreath-body">
+          <h3>Rustikální věnec</h3>
+          <p>Chvojí, sušený pomeranč, skořice a šišky. Voní celým bytem.</p>
+          <!-- TODO: replace price -->
+          <span class="price">od 890 Kč</span>
+        </div>
+      </article>
+      <article class="wreath reveal" data-d="2">
+        <div class="wreath-img">
+          <!-- REPLACE with client photo: xmas-advent-candles.jpg -->
+          <img loading="lazy" decoding="async" width="800" height="1000"
+            src="https://images.unsplash.com/photo-1577025728734-7ec67bdb97d0?auto=format&fit=crop&w=640&h=800&q=70"
+            srcset="https://images.unsplash.com/photo-1577025728734-7ec67bdb97d0?auto=format&fit=crop&w=480&h=600&q=70 480w, https://images.unsplash.com/photo-1577025728734-7ec67bdb97d0?auto=format&fit=crop&w=800&h=1000&q=70 800w, https://images.unsplash.com/photo-1577025728734-7ec67bdb97d0?auto=format&fit=crop&w=1200&h=1500&q=70 1200w"
+            sizes="(min-width:768px) 31vw, 85vw"
+            alt="xmas-advent-candles: adventní věnec se čtyřmi červenými svíčkami">
+        </div>
+        <div class="wreath-body">
+          <h3>Adventní věnec se svíčkami</h3>
+          <p>Klasika na stůl se čtyřmi svíčkami. Barvy svíček podle vašeho přání.</p>
+          <!-- TODO: replace price -->
+          <span class="price">od 990 Kč</span>
+        </div>
+      </article>
+      <article class="wreath reveal" data-d="3">
+        <div class="wreath-img">
+          <!-- REPLACE with client photo: xmas-wreath-pinecones.jpg -->
+          <img loading="lazy" decoding="async" width="800" height="1000"
+            src="https://images.unsplash.com/photo-1766823343169-f3837a5ed114?auto=format&fit=crop&w=640&h=800&q=70"
+            srcset="https://images.unsplash.com/photo-1766823343169-f3837a5ed114?auto=format&fit=crop&w=480&h=600&q=70 480w, https://images.unsplash.com/photo-1766823343169-f3837a5ed114?auto=format&fit=crop&w=800&h=1000&q=70 800w, https://images.unsplash.com/photo-1766823343169-f3837a5ed114?auto=format&fit=crop&w=1200&h=1500&q=70 1200w"
+            sizes="(min-width:768px) 31vw, 85vw"
+            alt="xmas-wreath-pinecones: vánoční věnec na dveře s ozdobami a stuhou">
+        </div>
+        <div class="wreath-body">
+          <h3>Věnec na dveře</h3>
+          <p>Slavnostní přivítání pro hosty. Se stuhou, ozdobami a šiškami.</p>
+          <!-- TODO: replace price -->
+          <span class="price">od 790 Kč</span>
+        </div>
+      </article>
+    </div>
+    <div class="xmas-cta reveal">
+      <a class="btn btn-red" href="#objednavka" data-type="Adventní / vánoční věnec">Rezervovat věnec <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <small>Hotové věnce k vyzvednutí v OD Hasso, na objednávku do 3 dnů.</small>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CATEGORIES ============ -->
+<section class="section" id="kytice" aria-labelledby="cat-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Co u nás najdete</span>
+      <h2 id="cat-title">Květiny pro <em>každou chvíli</em></h2>
+      <p>Narozeniny, poděkování, omluva nebo jen tak. Přijďte si vybrat, nebo nám řekněte, pro koho kytice bude, a my ji uvážeme.</p>
+    </div>
+    <div class="cats">
+      <a class="cat wide reveal" href="#objednavka" data-type="Kytice">
+        <span class="tag">Nejoblíbenější</span>
+        <div class="cat-img">
+          <!-- REPLACE with client photo: cat-kytice.jpg -->
+          <img loading="lazy" decoding="async" width="900" height="600"
+            src="https://images.unsplash.com/photo-1572454591674-2739f30d8c40?auto=format&fit=crop&w=800&h=533&q=70"
+            srcset="https://images.unsplash.com/photo-1572454591674-2739f30d8c40?auto=format&fit=crop&w=560&h=373&q=70 560w, https://images.unsplash.com/photo-1572454591674-2739f30d8c40?auto=format&fit=crop&w=900&h=600&q=70 900w, https://images.unsplash.com/photo-1572454591674-2739f30d8c40?auto=format&fit=crop&w=1600&h=1067&q=70 1600w"
+            sizes="(min-width:760px) 50vw, 100vw"
+            alt="cat-kytice: míchaná kytice v růžových a béžových tónech">
+        </div>
+        <div class="cat-body"><h3>Kytice</h3><p>Sezónní květiny vázané na počkání, od drobných po velkolepé.</p></div>
+      </a>
+      <a class="cat wide reveal" data-d="1" href="#objednavka" data-type="Růže">
+        <div class="cat-img">
+          <!-- REPLACE with client photo: cat-ruze.jpg -->
+          <img loading="lazy" decoding="async" width="900" height="600"
+            src="https://images.unsplash.com/photo-1594505270395-a47b48ffbc74?auto=format&fit=crop&w=800&h=533&q=70"
+            srcset="https://images.unsplash.com/photo-1594505270395-a47b48ffbc74?auto=format&fit=crop&w=560&h=373&q=70 560w, https://images.unsplash.com/photo-1594505270395-a47b48ffbc74?auto=format&fit=crop&w=900&h=600&q=70 900w, https://images.unsplash.com/photo-1594505270395-a47b48ffbc74?auto=format&fit=crop&w=1600&h=1067&q=70 1600w"
+            sizes="(min-width:760px) 50vw, 100vw"
+            alt="cat-ruze: pastelově růžová růže zblízka">
+        </div>
+        <div class="cat-body"><h3>Růže</h3><p>Na kusy i ve velkých kyticích. Pastelové, rudé i bílé.</p></div>
+      </a>
+      <a class="cat reveal" href="#objednavka" data-type="Květinové aranžmá">
+        <div class="cat-img">
+          <!-- REPLACE with client photo: cat-aranzma.jpg -->
+          <img loading="lazy" decoding="async" width="600" height="750"
+            src="https://images.unsplash.com/photo-1457089328109-e5d9bd499191?auto=format&fit=crop&w=480&h=600&q=70"
+            srcset="https://images.unsplash.com/photo-1457089328109-e5d9bd499191?auto=format&fit=crop&w=360&h=450&q=70 360w, https://images.unsplash.com/photo-1457089328109-e5d9bd499191?auto=format&fit=crop&w=600&h=750&q=70 600w, https://images.unsplash.com/photo-1457089328109-e5d9bd499191?auto=format&fit=crop&w=1100&h=1375&q=70 1100w"
+            sizes="(min-width:760px) 33vw, 50vw"
+            alt="cat-aranzma: květinové aranžmá ve váze v interiéru">
+        </div>
+        <div class="cat-body"><h3>Aranžmá</h3><p>Do kanceláře, restaurace i domů. Vydrží dlouho.</p></div>
+      </a>
+      <a class="cat reveal" data-d="1" href="#svatby">
+        <div class="cat-img">
+          <!-- REPLACE with client photo: cat-svatby.jpg -->
+          <img loading="lazy" decoding="async" width="600" height="750"
+            src="https://images.unsplash.com/photo-1595467959554-9ffcbf37f10f?auto=format&fit=crop&w=480&h=600&q=70"
+            srcset="https://images.unsplash.com/photo-1595467959554-9ffcbf37f10f?auto=format&fit=crop&w=360&h=450&q=70 360w, https://images.unsplash.com/photo-1595467959554-9ffcbf37f10f?auto=format&fit=crop&w=600&h=750&q=70 600w, https://images.unsplash.com/photo-1595467959554-9ffcbf37f10f?auto=format&fit=crop&w=1100&h=1375&q=70 1100w"
+            sizes="(min-width:760px) 33vw, 50vw"
+            alt="cat-svatby: bílozelená svatební kytice">
+        </div>
+        <div class="cat-body"><h3>Svatební floristika</h3><p>Kytice nevěsty, korsáže i výzdoba obřadu.</p></div>
+      </a>
+      <a class="cat reveal" data-d="2" href="#kontakt">
+        <div class="cat-img">
+          <!-- REPLACE with client photo: cat-doplnky.jpg -->
+          <img loading="lazy" decoding="async" width="600" height="750"
+            src="https://images.unsplash.com/photo-1608070102766-80f61bf9d7e6?auto=format&fit=crop&w=480&h=600&q=70"
+            srcset="https://images.unsplash.com/photo-1608070102766-80f61bf9d7e6?auto=format&fit=crop&w=360&h=450&q=70 360w, https://images.unsplash.com/photo-1608070102766-80f61bf9d7e6?auto=format&fit=crop&w=600&h=750&q=70 600w, https://images.unsplash.com/photo-1608070102766-80f61bf9d7e6?auto=format&fit=crop&w=1100&h=1375&q=70 1100w"
+            sizes="(min-width:760px) 33vw, 50vw"
+            alt="cat-doplnky: svíčky a dekorace">
+        </div>
+        <div class="cat-body"><h3>Doplňky</h3><p>Vázy, svíčky, přáníčka a drobné dárky ke kytici.</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="divider reveal" aria-hidden="true"><svg viewBox="0 0 600 40"><use href="#divider"/></svg></div>
+
+<!-- ============ PRICES ============ -->
+<section class="section prices-bg" id="cenik" aria-labelledby="price-title">
+  <div class="wrap prices-grid">
+    <div class="reveal">
+      <div class="section-head" style="margin-bottom:24px">
+        <span class="eyebrow">Ceník</span>
+        <h2 id="price-title">Základní <em>ceny</em></h2>
+        <p>Každou kytici vážeme individuálně. Řekněte nám rozpočet a my z něj vykouzlíme to nejlepší.</p>
+      </div>
+      <div class="price-aside">
+        <h3>Na přání</h3>
+        <p style="color:var(--ink-soft);font-size:15px">Nevíte, co vybrat? Stačí napsat:</p>
+        <ul>
+          <li>pro koho a při jaké příležitosti</li>
+          <li>oblíbené barvy nebo květiny</li>
+          <li>rozpočet a kdy si kytici vyzvednete</li>
+        </ul>
+        <a class="btn btn-ink" href="#objednavka">Poslat poptávku</a>
+      </div>
+    </div>
+    <div class="reveal" data-d="1">
+      <!-- TODO: replace with real prices from the client -->
+      <table class="price-table" role="table">
+        <caption>Orientační ceník</caption>
+        <tbody role="rowgroup">
+          <tr role="row"><th scope="row" role="rowheader">Kytice<small>sezónní, vázaná na počkání</small></th><td role="cell">od 490 Kč</td></tr>
+          <tr role="row"><th scope="row" role="rowheader">Růže<small>na kusy, různé barvy</small></th><td role="cell">od 59 Kč/ks</td></tr>
+          <tr role="row"><th scope="row" role="rowheader">Kytice z růží<small>15 a více kusů</small></th><td role="cell">od 1 190 Kč</td></tr>
+          <tr role="row"><th scope="row" role="rowheader">Květinové aranžmá<small>v květináči nebo boxu</small></th><td role="cell">od 690 Kč</td></tr>
+          <tr role="row"><th scope="row" role="rowheader">Svatební kytice<small>včetně konzultace</small></th><td role="cell">od 1 900 Kč</td></tr>
+          <tr role="row"><th scope="row" role="rowheader">Korsáž pro ženicha<small>ladí s kyticí nevěsty</small></th><td role="cell">od 290 Kč</td></tr>
+          <tr role="row"><th scope="row" role="rowheader">Adventní věnec<small>listopad–prosinec</small></th><td role="cell">od 890 Kč</td></tr>
+        </tbody>
+      </table>
+      <p class="price-note">Ceny jsou orientační a liší se podle sezóny a druhu květin.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider reveal" aria-hidden="true"><svg viewBox="0 0 600 40"><use href="#divider"/></svg></div>
+
+<!-- ============ WEDDINGS ============ -->
+<section class="section" id="svatby" aria-labelledby="wed-title">
+  <div class="wrap wedding">
+    <div class="wedding-media reveal">
+      <div class="frame">
+        <!-- REPLACE with client photo: wedding-bride-bouquet.jpg -->
+        <img data-parallax loading="lazy" decoding="async" width="800" height="1000"
+          src="https://images.unsplash.com/photo-1521543832500-49e69fb2bea2?auto=format&fit=crop&w=640&h=800&q=70"
+          srcset="https://images.unsplash.com/photo-1521543832500-49e69fb2bea2?auto=format&fit=crop&w=480&h=600&q=70 480w, https://images.unsplash.com/photo-1521543832500-49e69fb2bea2?auto=format&fit=crop&w=800&h=1000&q=70 800w, https://images.unsplash.com/photo-1521543832500-49e69fb2bea2?auto=format&fit=crop&w=1400&h=1750&q=70 1400w"
+          sizes="(min-width:900px) 55vw, 100vw"
+          alt="wedding-bride-bouquet: nevěsta drží svatební kytici">
+      </div>
+      <div class="chip"><strong>Svatby 2027</strong>Přijímáme termíny na příští sezónu</div>
+    </div>
+    <div class="wedding-copy reveal" data-d="1">
+      <span class="eyebrow">Svatební floristika</span>
+      <h2 id="wed-title">Květiny pro váš <em>nejkrásnější den</em></h2>
+      <p>Kytici nevěsty navrhneme podle šatů, místa i vašeho příběhu. Postaráme se o korsáže, výzdobu obřadu i svatební tabule. Klidně a bez stresu.</p>
+      <ol class="steps">
+        <li><div><strong>Nezávazná konzultace</strong><span>Osobně v OD Hasso nebo online. Probereme styl, barvy a rozpočet.</span></div></li>
+        <li><div><strong>Návrh na míru</strong><span>Připravíme návrh květin a cenovou nabídku.</span></div></li>
+        <li><div><strong>Svatební den</strong><span>Čerstvě uvázané květiny připravené k vyzvednutí, nebo je přivezeme.</span></div></li>
+      </ol>
+      <a class="btn btn-gold" href="#objednavka" data-type="Svatební kytice">Nezávazná poptávka <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<!-- TODO: replace with real reviews (Google / Instagram), with the customer's consent -->
+<section class="section reviews-bg" aria-labelledby="rev-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Recenze</span>
+      <h2 id="rev-title">Co říkají <em>zákazníci</em></h2>
+    </div>
+    <div class="reviews">
+      <figure class="review reveal" style="margin:0">
+        <blockquote><p>Sem vložíme skutečnou recenzi zákazníka. Krátký text o kytici a zážitku z nákupu.</p></blockquote>
+        <footer><span class="avatar" aria-hidden="true">J</span><div><strong>Jméno zákazníka</strong><span>Zdroj recenze (Google / Instagram)</span></div></footer>
+      </figure>
+      <figure class="review reveal" data-d="1" style="margin:0">
+        <blockquote><p>Sem vložíme skutečnou recenzi zákazníka. Například o svatební kytici nebo aranžmá.</p></blockquote>
+        <footer><span class="avatar" aria-hidden="true">J</span><div><strong>Jméno zákazníka</strong><span>Zdroj recenze (Google / Instagram)</span></div></footer>
+      </figure>
+      <figure class="review reveal" data-d="2" style="margin:0">
+        <blockquote><p>Sem vložíme skutečnou recenzi zákazníka. Například o adventním věnci nebo přístupu v obchodě.</p></blockquote>
+        <footer><span class="avatar" aria-hidden="true">J</span><div><strong>Jméno zákazníka</strong><span>Zdroj recenze (Google / Instagram)</span></div></footer>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INSTAGRAM ============ -->
+<section class="section" aria-labelledby="ig-title" style="padding-bottom:clamp(48px,8vw,90px)">
+  <div class="wrap">
+    <div class="ig-head reveal">
+      <div>
+        <span class="eyebrow">Instagram</span>
+        <h2 id="ig-title">Z naší dílny</h2>
+      </div>
+      <a class="ig-handle" href="https://www.instagram.com/sadlovsky_flowers/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>@sadlovsky_flowers</a>
+    </div>
+  </div>
+  <!-- REPLACE with client photos: ig-1.jpg … ig-6.jpg (square crops from their Instagram) -->
+  <div class="ig-grid">
+      <a href="https://www.instagram.com/sadlovsky_flowers/" target="_blank" rel="noopener" aria-label="Instagram Sadlovsky flowers: kytice ve váze"><span class="ig-clip"><img loading="lazy" decoding="async" width="400" height="400" src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=400&h=400&q=65" srcset="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=400&h=400&q=65 400w, https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=800&h=800&q=65 800w" sizes="(min-width:768px) 17vw, 33vw" alt="ig-1: růžová kytice ve skleněné váze"></span></a>
+      <a href="https://www.instagram.com/sadlovsky_flowers/" target="_blank" rel="noopener" aria-label="Instagram Sadlovsky flowers: květiny v obchodě"><span class="ig-clip"><img loading="lazy" decoding="async" width="400" height="400" src="https://images.unsplash.com/photo-1589244159943-460088ed5c92?auto=format&fit=crop&w=400&h=400&q=65" srcset="https://images.unsplash.com/photo-1589244159943-460088ed5c92?auto=format&fit=crop&w=400&h=400&q=65 400w, https://images.unsplash.com/photo-1589244159943-460088ed5c92?auto=format&fit=crop&w=800&h=800&q=65 800w" sizes="(min-width:768px) 17vw, 33vw" alt="ig-2: růžové květiny v kbelíku v obchodě"></span></a>
+      <a href="https://www.instagram.com/sadlovsky_flowers/" target="_blank" rel="noopener" aria-label="Instagram Sadlovsky flowers: floristka při práci"><span class="ig-clip"><img loading="lazy" decoding="async" width="400" height="400" src="https://images.unsplash.com/photo-1642751652611-bb9a7cad58a3?auto=format&fit=crop&w=400&h=400&q=65" srcset="https://images.unsplash.com/photo-1642751652611-bb9a7cad58a3?auto=format&fit=crop&w=400&h=400&q=65 400w, https://images.unsplash.com/photo-1642751652611-bb9a7cad58a3?auto=format&fit=crop&w=800&h=800&q=65 800w" sizes="(min-width:768px) 17vw, 33vw" alt="ig-3: floristka aranžuje květiny do vázy"></span></a>
+      <a href="https://www.instagram.com/sadlovsky_flowers/" target="_blank" rel="noopener" aria-label="Instagram Sadlovsky flowers: bílé chryzantémy"><span class="ig-clip"><img loading="lazy" decoding="async" width="400" height="400" src="https://images.unsplash.com/photo-1712324014968-018a63a4d0e8?auto=format&fit=crop&w=400&h=400&q=65" srcset="https://images.unsplash.com/photo-1712324014968-018a63a4d0e8?auto=format&fit=crop&w=400&h=400&q=65 400w, https://images.unsplash.com/photo-1712324014968-018a63a4d0e8?auto=format&fit=crop&w=800&h=800&q=65 800w" sizes="(min-width:768px) 17vw, 33vw" alt="ig-4: bílé květiny ve váze na stole"></span></a>
+      <a href="https://www.instagram.com/sadlovsky_flowers/" target="_blank" rel="noopener" aria-label="Instagram Sadlovsky flowers: kytice z růží"><span class="ig-clip"><img loading="lazy" decoding="async" width="400" height="400" src="https://images.unsplash.com/photo-1525258946800-98cfd641d0de?auto=format&fit=crop&w=400&h=400&q=65" srcset="https://images.unsplash.com/photo-1525258946800-98cfd641d0de?auto=format&fit=crop&w=400&h=400&q=65 400w, https://images.unsplash.com/photo-1525258946800-98cfd641d0de?auto=format&fit=crop&w=800&h=800&q=65 800w" sizes="(min-width:768px) 17vw, 33vw" alt="ig-5: kytice bílých a růžových růží v rukou"></span></a>
+      <a href="https://www.instagram.com/sadlovsky_flowers/" target="_blank" rel="noopener" aria-label="Instagram Sadlovsky flowers: barevné kytice"><span class="ig-clip"><img loading="lazy" decoding="async" width="400" height="400" src="https://images.unsplash.com/photo-1565695951564-007d8f297e48?auto=format&fit=crop&w=400&h=400&q=65" srcset="https://images.unsplash.com/photo-1565695951564-007d8f297e48?auto=format&fit=crop&w=400&h=400&q=65 400w, https://images.unsplash.com/photo-1565695951564-007d8f297e48?auto=format&fit=crop&w=800&h=800&q=65 800w" sizes="(min-width:768px) 17vw, 33vw" alt="ig-6: barevné kytice v květinářství"></span></a>
+  </div>
+</section>
+
+<div class="divider reveal" aria-hidden="true"><svg viewBox="0 0 600 40"><use href="#divider"/></svg></div>
+
+<!-- ============ CONTACT / ORDER ============ -->
+<section class="section contact-bg" id="kontakt" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Kontakt a objednávka</span>
+      <h2 id="contact-title">Objednejte si <em>kytici</em></h2>
+      <p>Vyplňte krátký formulář a ozveme se vám zpět. Nebo se rovnou zastavte v obchodě.</p>
+    </div>
+
+    <div class="contact">
+      <!-- TODO: connect form to a backend (Formspree / Vercel function / e-mail). Currently front-end only. -->
+      <form class="card form reveal" id="objednavka" novalidate>
+        <div class="form-inner">
+          <h3>Objednávka</h3>
+          <p>Odpovíme obvykle do 2 hodin v otevírací době.</p>
+          <div class="fgrid">
+            <div class="field">
+              <label for="f-name">Jméno</label>
+              <input id="f-name" name="jmeno" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="f-phone">Telefon</label>
+              <input id="f-phone" name="telefon" type="tel" autocomplete="tel" inputmode="tel" placeholder="+420" required>
+            </div>
+            <div class="field">
+              <label for="f-type">Typ kytice</label>
+              <select id="f-type" name="typ">
+                <option>Kytice</option>
+                <option>Růže</option>
+                <option>Květinové aranžmá</option>
+                <option>Svatební kytice</option>
+                <option>Adventní / vánoční věnec</option>
+                <option>Jiné (napište do poznámky)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-date">Datum vyzvednutí</label>
+              <input id="f-date" name="datum" type="date">
+            </div>
+            <div class="field full">
+              <label for="f-note">Poznámka <span class="opt">(nepovinné)</span></label>
+              <textarea id="f-note" name="poznamka" placeholder="Pro koho, barvy, rozpočet…"></textarea>
+            </div>
+          </div>
+          <button class="btn btn-gold" type="submit">Odeslat objednávku <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <p class="form-legal">Údaje použijeme jen k vyřízení vaší objednávky.</p>
+        </div>
+        <div class="thanks" role="status" aria-live="polite">
+          <svg viewBox="0 0 64 56" aria-hidden="true" style="color:var(--gold)"><use href="#lotus"/></svg>
+          <h3>Děkujeme<span data-thanks-name></span>!</h3>
+          <p>Vaši objednávku jsme přijali. Brzy se vám ozveme a domluvíme detaily.</p>
+          <button class="btn btn-ink" type="button" data-reset>Nová objednávka</button>
+        </div>
+      </form>
+
+      <aside class="card info reveal" data-d="1" aria-label="Adresa a otevírací doba">
+        <p class="status"><span class="dot" data-dot></span><span data-open-status>Otevírací doba</span></p>
+        <address class="addr">
+          <strong>Sadlovsky flowers</strong>
+          Obchodní Dům Hasso<br>
+          Breitcetlova 771/6<br>
+          198 00 Praha 9 (Černý Most)
+        </address>
+        <div>
+          <h3 style="font-size:24px;margin-bottom:6px">Otevírací doba</h3>
+          <table class="hours">
+            <tbody role="rowgroup">
+              <tr data-days="1,2,3,4,5"><td>Pondělí – Pátek</td><td>9:00 – 19:00</td></tr>
+              <tr data-days="6"><td>Sobota</td><td>9:00 – 13:00</td></tr>
+              <tr data-days="0"><td>Neděle</td><td>zavřeno</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="contact-links">
+          <!-- TODO: replace phone number -->
+          <a href="tel:+420XXXXXXXXX"><svg aria-hidden="true"><use href="#i-phone"/></svg>+420 XXX XXX XXX</a>
+          <!-- TODO: replace e-mail -->
+          <a href="mailto:info@sflowers.biz"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg>info@sflowers.biz</a>
+          <a href="https://www.instagram.com/sadlovsky_flowers/" target="_blank" rel="noopener"><svg aria-hidden="true" style="fill:none"><use href="#i-ig"/></svg>@sadlovsky_flowers</a>
+        </div>
+      </aside>
+    </div>
+
+    <div class="map reveal">
+      <iframe title="Mapa: OD Hasso, Breitcetlova 771/6, Praha 9" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Breitcetlova+771%2F6%2C+198+00+Praha+9&z=16&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="fgrid-foot">
+      <div>
+        <a class="logo" href="#top" aria-label="Sadlovsky flowers, na začátek stránky">
+          <svg viewBox="0 0 214 56" aria-hidden="true">
+            <use href="#lotus" x="0" y="2" width="52" height="46" style="color:var(--logo-mark)"/>
+            <text class="l-main" x="60" y="29">SADLOVSKY</text>
+            <text class="l-script" x="207" y="50" text-anchor="end">flowers</text>
+          </svg>
+        </a>
+        <p class="tagline">Květinářství s láskou k detailu. Kytice, svatby a sezónní dekorace z Černého Mostu.</p>
+      </div>
+      <div>
+        <h4>Otevírací doba</h4>
+        <ul>
+          <li>Po–Pá 9:00–19:00</li>
+          <li>So 9:00–13:00</li>
+          <li>Ne zavřeno</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Adresa</h4>
+        <address>Obchodní Dům Hasso<br>Breitcetlova 771/6<br>198 00 Praha 9</address>
+      </div>
+      <div>
+        <h4>Sledujte nás</h4>
+        <ul>
+          <li><a href="https://www.instagram.com/sadlovsky_flowers/" target="_blank" rel="noopener">Instagram @sadlovsky_flowers</a></li>
+          <!-- TODO: replace phone + e-mail -->
+          <li><a href="tel:+420XXXXXXXXX">+420 XXX XXX XXX</a></li>
+          <li><a href="mailto:info@sflowers.biz">info@sflowers.biz</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Sadlovsky flowers · Květinářství</span>
+      <a href="#top">Zpět nahoru ↑</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating mobile actions -->
+<div class="fab" aria-label="Rychlý kontakt">
+  <a class="fab-ig" href="https://www.instagram.com/sadlovsky_flowers/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>Napsat na Instagram</a>
+  <!-- TODO: replace phone number -->
+  <a class="fab-call" href="tel:+420XXXXXXXXX" aria-label="Zavolat do květinářství"><svg aria-hidden="true"><use href="#i-phone"/></svg></a>
+</div>
+
+<script>
+(function(){
+  var d=document, root=d.documentElement;
+  root.classList.add('js');
+
+  /* ---- header shadow + floating buttons ---- */
+  var header=d.querySelector('.header'), fab=d.querySelector('.fab');
+  function onScroll(){
+    var y=window.scrollY;
+    header.classList.toggle('scrolled', y>60);
+    fab.classList.toggle('show', y>window.innerHeight*0.6);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  /* ---- burger ---- */
+  var burger=d.querySelector('.burger'), mnav=d.getElementById('mnav');
+  function setMenu(open){
+    burger.setAttribute('aria-expanded', open);
+    burger.setAttribute('aria-label', open?'Zavřít menu':'Otevřít menu');
+    mnav.classList.toggle('open', open);
+    header.classList.toggle('menu-open', open);
+  }
+  burger.addEventListener('click', function(){ setMenu(burger.getAttribute('aria-expanded')!=='true'); });
+  mnav.addEventListener('click', function(e){ if(e.target.closest('a')) setMenu(false); });
+  d.addEventListener('keydown', function(e){ if(e.key==='Escape') setMenu(false); });
+
+  /* (scroll reveals live in the EFFECTS script below) */
+
+  /* ---- opening hours (Prague time) ---- */
+  // [open, close] in minutes; index = weekday (0 = neděle)
+  var H={0:null,1:[540,1140],2:[540,1140],3:[540,1140],4:[540,1140],5:[540,1140],6:[540,780]};
+  var DAYS=['v neděli','v pondělí','v úterý','ve středu','ve čtvrtek','v pátek','v sobotu'];
+  function fmt(m){ return Math.floor(m/60)+':'+String(m%60).padStart(2,'0'); }
+  function pragueNow(){
+    var p={}; new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Prague',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'})
+      .formatToParts(new Date()).forEach(function(x){ p[x.type]=x.value; });
+    var wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[p.weekday];
+    return {day:wd, min:(+p.hour)*60+(+p.minute)};
+  }
+  function updateHours(){
+    var n=pragueNow(), h=H[n.day], text, open=false;
+    if(h && n.min>=h[0] && n.min<h[1]){ open=true; text='Dnes otevřeno do '+fmt(h[1]); }
+    else if(h && n.min<h[0]){ text='Zavřeno · dnes otevíráme v '+fmt(h[0]); }
+    else {
+      for(var i=1;i<=7;i++){
+        var dd=(n.day+i)%7;
+        if(H[dd]){ text='Zavřeno · otevíráme '+(i===1?'zítra':DAYS[dd])+' v '+fmt(H[dd][0]); break; }
+      }
+    }
+    d.querySelectorAll('[data-open-status]').forEach(function(el){ el.textContent=text; });
+    d.querySelectorAll('[data-dot]').forEach(function(el){ el.classList.toggle('closed', !open); });
+    d.querySelectorAll('.hours tr').forEach(function(tr){
+      tr.classList.toggle('today', tr.dataset.days.split(',').indexOf(String(n.day))>-1);
+    });
+  }
+  updateHours(); setInterval(updateHours, 60000);
+
+  /* ---- order form (front-end only) ---- */
+  var form=d.getElementById('objednavka'), typeSel=d.getElementById('f-type'), dateIn=d.getElementById('f-date');
+  var t=new Date(); dateIn.min=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
+
+  // CTA links with data-type preselect the bouquet type
+  d.querySelectorAll('a[data-type]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var v=a.dataset.type;
+      for(var i=0;i<typeSel.options.length;i++){ if(typeSel.options[i].text===v){ typeSel.selectedIndex=i; } }
+    });
+  });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var ok=true, first=null;
+    form.querySelectorAll('[required]').forEach(function(f){
+      var bad=!f.value.trim() || (f.type==='tel' && f.value.replace(/\D/g,'').length<9);
+      f.setAttribute('aria-invalid', bad); if(bad){ ok=false; first=first||f; }
+    });
+    if(!ok){ first.focus(); return; }
+    // TODO: send data to backend here (fetch to Formspree / Vercel function)
+    var name=form.jmeno.value.trim().split(' ')[0];
+    form.querySelector('[data-thanks-name]').textContent=name?', '+name:'';
+    form.classList.add('sent');
+    form.querySelector('.thanks').scrollIntoView({block:'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  });
+  form.querySelectorAll('[required]').forEach(function(f){ f.addEventListener('input', function(){ f.removeAttribute('aria-invalid'); }); });
+  form.querySelector('[data-reset]').addEventListener('click', function(){ form.reset(); form.classList.remove('sent'); });
+})();
+</script>
+
+<!-- =====================================================================
+     EFFECTS
+     Each numbered block is independent and matches the numbered part of the
+     EFFECTS CSS block. Delete a block (and its CSS) to remove that effect.
+     Every block checks prefers-reduced-motion.
+     ===================================================================== -->
+<script>
+(function(){
+  var d=document, w=window, root=d.documentElement;
+  var RM=w.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var FINE=w.matchMedia('(hover: hover) and (pointer: fine)').matches;   // real mouse
+  var NARROW=w.matchMedia('(max-width: 767px)');
+  var HAS_IO='IntersectionObserver' in w;
+  function rand(a,b){ return a+Math.random()*(b-a); }
+  function onceVisible(el, cb, opts){
+    if(!HAS_IO){ cb(); return; }
+    var o=new IntersectionObserver(function(en){ if(en[0].isIntersecting){ o.disconnect(); cb(); } }, opts||{});
+    o.observe(el);
+  }
+
+  /* ---- 1a. Hero headline: word-by-word reveal ---- */
+  var h1=d.querySelector('.hero h1');
+  try{
+    if(h1 && !RM){
+      h1.setAttribute('aria-label', h1.textContent.replace(/\s+/g,' ').trim());
+      var wi=0;
+      (function split(node){
+        [].slice.call(node.childNodes).forEach(function(n){
+          if(n.nodeType===1){ split(n); return; }
+          if(n.nodeType!==3) return;
+          var frag=d.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach(function(part){
+            if(!part) return;
+            if(/^\s+$/.test(part)){ frag.appendChild(d.createTextNode(part)); return; }
+            var s=d.createElement('span'); s.className='w'; s.setAttribute('aria-hidden','true');
+            s.style.setProperty('--i', wi++); s.textContent=part; frag.appendChild(s);
+          });
+          node.replaceChild(frag, n);
+        });
+      })(h1);
+    }
+  } finally { if(h1) h1.classList.add('split'); }
+
+  /* ---- 1b. Hero petals (16 desktop / 8 mobile), paused off-screen ---- */
+  var hero=d.querySelector('.hero');
+  if(hero && !RM){
+    var box=d.createElement('div'); box.className='petals'; box.setAttribute('aria-hidden','true');
+    var cols=['#F2C4CE','#C9A8D8','#B89A7A'], count=NARROW.matches?8:16;
+    for(var p=0;p<count;p++){
+      var col=cols[p%3], dur=rand(14,26), op=rand(.4,.75)*(col==='#B89A7A'?.6:1);
+      var el=d.createElement('span'); el.className='petal';
+      el.style.cssText='--x:'+rand(0,98).toFixed(1)+'%;--s:'+rand(10,19).toFixed(0)+'px;--dur:'+dur.toFixed(1)+'s;--delay:'+(-rand(0,dur)).toFixed(1)+'s;--drift:'+rand(-70,70).toFixed(0)+'px;--sway:'+rand(4,7).toFixed(1)+'s;--r0:'+rand(0,360).toFixed(0)+'deg;--o:'+op.toFixed(2);
+      el.innerHTML='<svg viewBox="0 0 20 28"><path fill="'+col+'" d="M10 0C16 6 19 14 17 21c-1.5 4.5-5 7-7 7s-5.5-2.5-7-7C1 14 4 6 10 0z"/></svg>';
+      box.appendChild(el);
+    }
+    hero.insertBefore(box, hero.querySelector('.hero-in'));
+  }
+  if(hero && HAS_IO){   // pauses Ken Burns + petals when hero is off-screen
+    new IntersectionObserver(function(en){ hero.classList.toggle('paused', !en[0].isIntersecting); }).observe(hero);
+  }
+
+  /* ---- 2. Logo draw: pure CSS (see EFFECTS CSS #2) ---- */
+
+  /* ---- 3. Scroll reveals with stagger (observe once) ---- */
+  d.querySelectorAll('.ig-grid > a, .price-table tbody tr').forEach(function(el){ el.classList.add('reveal'); });
+  var reveals=[].slice.call(d.querySelectorAll('.reveal'));
+  reveals.forEach(function(el){
+    var sibs=[].filter.call(el.parentNode.children, function(c){ return c.classList.contains('reveal'); });
+    var idx=sibs.indexOf(el);
+    if(idx>0) el.style.setProperty('--rd', Math.min(idx,8)*80+'ms');
+  });
+  if(HAS_IO){
+    var rio=new IntersectionObserver(function(en){
+      en.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); rio.unobserve(e.target); } });
+    },{rootMargin:'0px 0px -8% 0px', threshold:.08});
+    reveals.forEach(function(el){ rio.observe(el); });
+  } else reveals.forEach(function(el){ el.classList.add('in'); });
+
+  /* ---- 4 + 10a. Scroll loop: parallax (desktop, max ±40px) + progress bar ---- */
+  var bar=d.createElement('div'); bar.className='progress'; bar.setAttribute('aria-hidden','true'); d.body.appendChild(bar);
+  var pxEls=[].slice.call(d.querySelectorAll('[data-parallax]')), pxOn=false, ticking=false, maxScroll=1;
+  function measure(){ maxScroll=Math.max(1, root.scrollHeight-w.innerHeight); }
+  function parallax(){
+    var vh=w.innerHeight;
+    var rects=pxEls.map(function(el){ return el.parentNode.getBoundingClientRect(); });   // read all…
+    pxEls.forEach(function(el,i){                                                       // …then write
+      var r=rects[i]; if(r.bottom<-200 || r.top>vh+200) return;
+      var prog=(r.top+r.height/2-vh/2)/(vh/2+r.height/2);   // -1 … 1 across the viewport
+      var y=Math.max(-40, Math.min(40, -prog*40));
+      el.style.transform='translate3d(0,'+y.toFixed(1)+'px,0)'+(el.tagName==='IMG'?' scale(1.14)':'');
+    });
+  }
+  function frame(){
+    ticking=false;
+    bar.style.transform='scaleX('+Math.min(1, w.scrollY/maxScroll).toFixed(4)+')';
+    if(pxOn) parallax();
+  }
+  function requestFrame(){ if(!ticking){ ticking=true; requestAnimationFrame(frame); } }
+  function setParallax(){
+    pxOn=!RM && !NARROW.matches;
+    if(!pxOn) pxEls.forEach(function(el){ el.style.transform=''; });
+    requestFrame();
+  }
+  w.addEventListener('scroll', requestFrame, {passive:true});
+  w.addEventListener('resize', function(){ measure(); requestFrame(); }, {passive:true});
+  w.addEventListener('load', function(){ measure(); requestFrame(); });
+  if(NARROW.addEventListener) NARROW.addEventListener('change', setParallax);
+  measure(); setParallax();
+
+  /* ---- 5. Category cards: "Zobrazit" overlay ---- */
+  d.querySelectorAll('.cat-img').forEach(function(c){
+    var s=d.createElement('span'); s.className='cat-cta'; s.setAttribute('aria-hidden','true');
+    s.innerHTML='Zobrazit <svg><use href="#i-arrow"/></svg>';
+    c.appendChild(s);
+  });
+
+  /* ---- 6. Snow in the Christmas section (canvas, ≤40 flakes, paused off-screen) ---- */
+  var xmas=d.querySelector('.xmas'), cv=xmas && xmas.querySelector('.xmas-snow');
+  if(cv && cv.getContext && !RM && HAS_IO){
+    var ctx=cv.getContext('2d'), flakes=[], W=0, H=0, dpr=Math.min(w.devicePixelRatio||1, 1.5);
+    var running=false, last=0, raf=0, N=NARROW.matches?20:40;
+    var sizeSnow=function(){ W=xmas.offsetWidth; H=xmas.offsetHeight; cv.width=Math.round(W*dpr); cv.height=Math.round(H*dpr); ctx.setTransform(dpr,0,0,dpr,0,0); };
+    var flake=function(top){ return {x:Math.random()*W, y:top?-4:Math.random()*H, r:rand(.6,1.8), v:rand(14,34), a:rand(.35,.8), ph:Math.random()*6.28, sw:rand(.4,1)}; };
+    var tick=function(t){
+      if(!running) return;
+      var dt=last?Math.min((t-last)/1000,.05):0; last=t;
+      ctx.clearRect(0,0,W,H); ctx.fillStyle='#fff';
+      for(var k=0;k<flakes.length;k++){
+        var f=flakes[k]; f.y+=f.v*dt; f.ph+=dt*f.sw;
+        if(f.y>H+4){ flakes[k]=flake(true); continue; }
+        ctx.globalAlpha=f.a; ctx.beginPath(); ctx.arc(f.x+Math.sin(f.ph)*8, f.y, f.r, 0, 6.2832); ctx.fill();
+      }
+      raf=requestAnimationFrame(tick);
+    };
+    sizeSnow(); for(var k=0;k<N;k++) flakes.push(flake(false));
+    if('ResizeObserver' in w) new ResizeObserver(sizeSnow).observe(xmas);
+    new IntersectionObserver(function(en){
+      var vis=en[0].isIntersecting;
+      if(vis && !running){ running=true; last=0; raf=requestAnimationFrame(tick); }
+      else if(!vis && running){ running=false; cancelAnimationFrame(raf); }
+    }).observe(xmas);
+  }
+
+  /* ---- 7. Magnetic hero CTA (mouse only, max 6px) ---- */
+  var mag=d.querySelector('.hero-ctas .btn-gold');
+  if(mag && FINE && !RM){
+    mag.classList.add('magnetic');
+    mag.addEventListener('mousemove', function(e){
+      var r=mag.getBoundingClientRect();
+      var x=(e.clientX-r.left)/r.width*2-1, y=(e.clientY-r.top)/r.height*2-1;
+      mag.style.transform='translate3d('+(x*6).toFixed(1)+'px,'+(y*6).toFixed(1)+'px,0)';
+    });
+    mag.addEventListener('mouseleave', function(){ mag.style.transform=''; });
+  }
+
+  /* ---- 8. Scroll spy: active nav link follows the section in view ---- */
+  if(HAS_IO){
+    var links={};
+    d.querySelectorAll('.nav a, .mnav li a').forEach(function(a){
+      var id=a.getAttribute('href').slice(1); (links[id]=links[id]||[]).push(a);
+    });
+    var spy=new IntersectionObserver(function(en){
+      en.forEach(function(e){
+        if(!e.isIntersecting) return;
+        d.querySelectorAll('.nav a.active, .mnav a.active').forEach(function(a){ a.classList.remove('active'); a.removeAttribute('aria-current'); });
+        (links[e.target.id]||[]).forEach(function(a){ a.classList.add('active'); a.setAttribute('aria-current','true'); });
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    d.querySelectorAll('main > section').forEach(function(s){ spy.observe(s); });
+  }
+
+  /* ---- 9. Price list: count up once when visible (rows fade via #3) ---- */
+  var table=d.querySelector('.price-table');
+  if(table && !RM && HAS_IO){
+    var fmt=function(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,' '); };
+    var cells=[].slice.call(table.querySelectorAll('td')).map(function(td){
+      var m=td.textContent.match(/^(.*?)(\d[\d\s ]*\d|\d)(.*)$/);
+      return m && {td:td, pre:m[1], n:+m[2].replace(/\D/g,''), post:m[3]};
+    }).filter(Boolean);
+    var widths=cells.map(function(c){ return c.td.offsetWidth; });            // lock widths: no table reflow
+    cells.forEach(function(c,i){ c.td.style.minWidth=widths[i]+'px'; c.td.textContent=c.pre+'0'+c.post; });
+    onceVisible(table, function(){
+      var t0=performance.now(), D=1600;
+      (function step(t){
+        var k=Math.min((t-t0)/D,1), e=1-Math.pow(1-k,3);
+        cells.forEach(function(c){ c.td.textContent=c.pre+fmt(Math.round(c.n*e))+c.post; });
+        if(k<1) requestAnimationFrame(step);
+      })(t0);
+    }, {threshold:.35});
+  }
+
+  /* ---- 10b. Custom cursor (mouse devices only): dot + lagging ring ---- */
+  if(FINE && !RM){
+    var dot=d.createElement('div'), ring=d.createElement('div');
+    dot.className='cursor-dot'; ring.className='cursor-ring';
+    dot.setAttribute('aria-hidden','true'); ring.setAttribute('aria-hidden','true');
+    d.body.appendChild(dot); d.body.appendChild(ring); root.classList.add('has-cursor');
+    var mx=0,my=0,rx=0,ry=0,rs=1,ts=1,loop=false,seen=false;
+    var follow=function(){
+      rx+=(mx-rx)*.16; ry+=(my-ry)*.16; rs+=(ts-rs)*.18;
+      ring.style.transform='translate3d('+rx.toFixed(1)+'px,'+ry.toFixed(1)+'px,0) scale('+rs.toFixed(3)+')';
+      if(Math.abs(mx-rx)+Math.abs(my-ry)+Math.abs(ts-rs)>.08) requestAnimationFrame(follow); else loop=false;
+    };
+    var kick=function(){ if(seen && !loop){ loop=true; requestAnimationFrame(follow); } };   // nothing runs before the first mousemove
+    d.addEventListener('mousemove', function(e){
+      mx=e.clientX; my=e.clientY;
+      dot.style.transform='translate3d('+mx+'px,'+my+'px,0)';
+      if(!seen){   // place the ring under the pointer *before* revealing it
+        rx=mx; ry=my; seen=true;
+        ring.style.transform='translate3d('+rx+'px,'+ry+'px,0) scale('+rs+')';
+      }
+      root.classList.add('cursor-on'); kick();
+    }, {passive:true});
+    d.addEventListener('mouseover', function(e){
+      ts=e.target.closest('a, button, label, summary, [role="button"]') ? 1.8 : 1; kick();
+    }, {passive:true});
+    d.addEventListener('mouseout', function(e){ if(!e.relatedTarget) root.classList.remove('cursor-on'); });  // left window / entered map iframe
+  }
+})();
+</script>
+</body>
+</html>
